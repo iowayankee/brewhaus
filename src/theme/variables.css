@@ -1,0 +1,28 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+
+/* Global item theming: make all ion-items black background with light text */
+ion-item {
+  --background: #000; /* Ionic item background */
+  --color: #f1f1f1;   /* Ionic item text color */
+  background: #000;   /* fallback for host */
+  color: #f1f1f1;     /* ensure slotted content is light */
+}
+
+
+/* Global item theming: make all ion-items black background with light text */
+ion-item {
+  --background: #000; /* Ionic item background */
+  --color: #f1f1f1;   /* Ionic item text color */
+  background: #000;   /* fallback for host */
+  color: #f1f1f1;     /* ensure slotted content is light */
+}
+
+/* Global button theming: saddlebrown background and 0.5rem padding */
+ion-button {
+  --background: saddlebrown;
+  --padding-top: 0.5rem;
+  --padding-bottom: 0.5rem;
+  --padding-start: 0.5rem;
+  --padding-end: 0.5rem;
+}

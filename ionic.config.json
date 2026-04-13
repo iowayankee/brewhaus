@@ -1,0 +1,7 @@
+{
+  "name": "barkerBrewHaus",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
